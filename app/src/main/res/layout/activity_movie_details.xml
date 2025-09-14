@@ -73,7 +73,7 @@
                     app:layout_constraintTop_toBottomOf="@id/movie_title"
                     app:layout_constraintEnd_toEndOf="parent" />
 
-                <!-- Rating (read-only) -->
+                <!-- Rating -->
                 <RatingBar
                     android:id="@+id/movie_rating"
                     style="?android:attr/ratingBarStyleSmall"
@@ -119,16 +119,19 @@
                 android:textSize="16sp"
                 android:textColor="@android:color/darker_gray"
                 android:visibility="gone" />
+
+            <!-- ✅ Plain Button (safe fix) -->
             <Button
                 android:id="@+id/watch_trailer_button"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="▶ Watch Trailer"
-                android:backgroundTint="@color/purple_700"
+                android:textAllCaps="false"
+                android:layout_margin="16dp"
+                android:visibility="gone"
+                android:background="@color/purple_700"
                 android:textColor="@android:color/white"
-                android:layout_marginTop="12dp"
-                android:visibility="gone" />
-
+                android:padding="12dp" />
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

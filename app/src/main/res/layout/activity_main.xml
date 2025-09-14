@@ -5,18 +5,17 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- ✅ App bar (only one header with title + search icon) -->
+    <!-- ✅ Toolbar with title + search icon -->
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         android:background="@color/purple_500"
-        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
         app:title="MyMovies"
         app:titleTextColor="@android:color/white"
         app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
 
-    <!-- ✅ Content -->
+    <!-- ✅ Content area -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -28,13 +27,14 @@
             android:layout_height="wrap_content"
             android:padding="8dp">
 
-            <!-- Popular -->
+            <!-- Popular Movies -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Popular"
                 android:textStyle="bold"
                 android:textSize="20sp"
+                android:textColor="@android:color/black"
                 android:paddingTop="8dp" />
 
             <androidx.recyclerview.widget.RecyclerView
@@ -43,13 +43,14 @@
                 android:layout_height="wrap_content"
                 android:paddingBottom="8dp" />
 
-            <!-- Top Rated -->
+            <!-- Top Rated Movies -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Top Rated"
                 android:textStyle="bold"
                 android:textSize="20sp"
+                android:textColor="@android:color/black"
                 android:paddingTop="8dp" />
 
             <androidx.recyclerview.widget.RecyclerView
@@ -58,13 +59,14 @@
                 android:layout_height="wrap_content"
                 android:paddingBottom="8dp" />
 
-            <!-- Upcoming -->
+            <!-- Upcoming Movies -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Upcoming"
                 android:textStyle="bold"
                 android:textSize="20sp"
+                android:textColor="@android:color/black"
                 android:paddingTop="8dp" />
 
             <androidx.recyclerview.widget.RecyclerView
@@ -73,7 +75,7 @@
                 android:layout_height="wrap_content"
                 android:paddingBottom="8dp" />
 
-            <!-- 🔍 Search results -->
+            <!-- 🔍 Search Results -->
             <androidx.recyclerview.widget.RecyclerView
                 android:id="@+id/search_results"
                 android:layout_width="match_parent"
