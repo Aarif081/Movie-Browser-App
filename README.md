@@ -16,7 +16,4 @@ Browse popular, top-rated, and upcoming movies, search by title, and view detail
 - TMDb API for movie data  
 
 
-🚀 Getting Started
-1. Clone the repository  
-   ```sh
-   git clone https://github.com/Aarif081/Movie-Browser-App.git
+
